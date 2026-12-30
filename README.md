@@ -178,13 +178,19 @@ The analysis uses the original dataset containing 8,807 records. Some
 analyses may use subsets of the data where appropriate.
 
 ## Repository Structure
-
-``` text
 Netflix-Content-Analysis/
 │
+├── images/│
+│   ├── yearly_additions.png
+│   ├── top_countries.png
+│   ├── top_genres.png
+│   ├── content_ratings.png
+│   ├── movie_duration.png
+│   └── tv_show_seasons.png
+│
 ├── Netflix_Content_Analysis.ipynb
+├── netflix_titles-dataset.csv
 └── README.md
-```
 
 ## How to Run
 
